@@ -17,6 +17,17 @@ colorscheme molokai
 set t_Co=256
 ```
 
+* git  
+```
+echo "# django-website8" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/tetsuyaf1100/django-website8.git
+git push -u origin main
+```
+
 * ~/.vimrc  (sample)
 ```
 set fenc=utf-8
