@@ -1,3 +1,9 @@
+* PizaCloudサーバ構築  
+```
+新規サーバ作成
+django
+```
+
 * get mokokai.vim
 ```
 mkdir -p ~/.vim/colors; cd ~/.vim; \
@@ -77,6 +83,10 @@ git remote add origin https://github.com/tetsuyaf1100/django-website8.git
 git push -u origin main
 ```
 
+* tutorial  
+```
+https://github.com/shun-rec/django-website-08
+```
 
 * for heroku
 ```
