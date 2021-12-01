@@ -5,7 +5,7 @@ git clone https://github.com/tomasr/molokai; \
 cp -r molokai/colors/molokai.vim ./colors/
 ```
 
-* ~/.vimrc  (sample)
+* ~/.vimrc  
 ```
 set fenc=utf-8
 set nobackup
@@ -13,22 +13,11 @@ set noswapfile
 set autoread
 set hidden
 set showcmd
-
 set number
-set virtualedit=onemore
-set smartindent
-set visualbell
-set showmatch
-set laststatus=2
-set wildmode=list:longest
 
 nnoremap j gj
 nnoremap k gk
 syntax enable
-
-set expandtab
-set tabstop=4
-set shiftwidth=4
 
 set ignorecase
 set smartcase
@@ -41,9 +30,12 @@ syntax on
 colorscheme molokai
 set t_Co=256
 
-autocmd FileType python setl autoindent
-autocmd FileType python setl smartindent cinwords=if,elif,else,for,while,try,except,finally,def,class
-autocmd FileType python setl tabstop=8 expandtab shiftwidth=4 softtabstop=4
+set smartindent
+set expandtab
+set tabstop=4
+set shiftwidth=4
+
+set paste
 ```
 
 * vim .gitconfig
@@ -86,4 +78,18 @@ git push -u origin main
 ```
 
 
+* for heroku
+```
+vim Procfile
+web: gunicorn pj_form.wsgi
+
+
+vim requirements.txt
+django
+gunicorn
+
+
+vim pj_form/settings.py
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+```
 
